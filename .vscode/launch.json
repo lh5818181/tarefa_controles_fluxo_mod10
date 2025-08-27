@@ -1,0 +1,17 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "ValidacaoNotas",
+            "request": "launch",
+            "mainClass": "com.controlefluxo.ValidacaoNotas",
+            "projectName": "ControleFluxoNotas_mod10_17c079e0"
+        },
+        {
+            "type": "java",
+            "name": "Java",
+            "request": "launch",
+            "stopOnEntry": false
+        }
+    ]
+}
